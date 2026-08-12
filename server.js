@@ -1,5 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
+import cors from "cors";
 import conectarBanco from "./src/database.js";
 
 import clienteRoutes from "./route/cliente.route.js";
@@ -10,6 +11,8 @@ dotenv.config();
 const app = express();
 
 app.use(express.json());
+app.use(cors());
+
 
 conectarBanco();    
 
